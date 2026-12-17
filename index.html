@@ -20,9 +20,7 @@
 <meta property="og:url" content="https://cardiologyclinic.co.il/">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalClinic", "@id": "https://cardiologyclinic.co.il/#clinic", "name": "אשד המכון הלבבי", "url": "https://cardiologyclinic.co.il/", "medicalSpecialty": "Cardiovascular", "address": {"@type": "PostalAddress", "streetAddress": "הערער 9, בניין שמעון, קומה 5", "addressLocality": "מודיעין", "addressCountry": "IL"}, "employee": {"@id": "https://cardiologyclinic.co.il/about-dr-harari.html#physician"}, "telephone": "+972-8-9555330"}, {"@type": "Physician", "@id": "https://cardiologyclinic.co.il/about-dr-harari.html#physician", "name": "ד״ר עמנואל הררי", "alternateName": ["Dr. Emanuel Harari", "עמנואל הררי"], "medicalSpecialty": ["Cardiovascular", "Interventional cardiology"], "jobTitle": "קרדיולוג התערבותי; מנהל היחידה למחלות מסתמים וצנתורים מבניים, אסותא אשדוד", "url": "https://cardiologyclinic.co.il/about-dr-harari.html", "worksFor": {"@type": "MedicalClinic", "name": "אשד המכון הלבבי", "url": "https://cardiologyclinic.co.il/", "telephone": "+972-8-9555330"}, "address": {"@type": "PostalAddress", "streetAddress": "הערער 9, בניין שמעון, קומה 5", "addressLocality": "מודיעין", "addressCountry": "IL"}, "telephone": "+972-8-9555330"}, {"@type": "WebSite", "name": "אשד המכון הלבבי – ד״ר עמנואל הררי", "url": "https://cardiologyclinic.co.il/", "inLanguage": "he"}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&family=Assistant:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
   :root{
     --navy: #14304A;
@@ -899,8 +897,34 @@
     outline-offset: 2px;
   }
 </style>
+<style id="a11y-fixes">
+.skip-link{position:absolute;top:-120px;inset-inline-start:12px;z-index:10000;background:#14304A;color:#fff;padding:10px 18px;border-radius:8px;font-weight:700;text-decoration:none;}
+.skip-link:focus{top:12px;outline:3px solid #F2C14E;outline-offset:2px;}
+main:focus{outline:none;}
+.legal-links{margin:14px 0 8px;font-size:.95rem;}
+.legal-links a{color:inherit;text-decoration:underline;text-underline-offset:3px;}
+.legal-links .sep{margin:0 .6em;opacity:.7;}
+mark.todo{background:#FFF3B0;color:#5A3D00;padding:0 .3em;border-radius:3px;}
+.legal-content ul{padding-inline-start:1.4em;margin:.6em 0 1em;}
+.legal-content li{margin:.4em 0;line-height:1.7;}
+.legal-content p{line-height:1.75;margin:.6em 0;}
+.legal-updated{color:var(--muted,#5B6B75);font-size:.95rem;margin-top:1.2em;}
+@media print{.skip-link{display:none;}}
+
+.appt-btn.maccabi{background:#00786F;}
+.appt-btn.meuhedet{background:#A65500;}
+.outcome-tag{color:#6F5629;}
+.condition-tag{color:#6F5629;}
+.nt-dot.rec,.nt-card.rec{--nt:#1E7A45;}
+.nt-dot.mod,.nt-card.mod{--nt:#A65500;}
+.nt-dot.avoid,.nt-card.avoid{--nt:#B3322E;}
+.nt-tag{opacity:1;}
+.calc-submit{background:var(--teal-dark,#0B6E70);}
+.calc-submit:hover{background:var(--navy-2,#1F4260);}
+</style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">דלג לתוכן הראשי</a>
 
 <div class="topbar">
   <div class="topbar-inner">
@@ -920,7 +944,7 @@
   </div>
 </div>
 
-<main>
+<main id="main-content" tabindex="-1">
 
   <section class="hero container">
     <span class="eyebrow">אשד המכון הלבבי</span>
@@ -945,6 +969,7 @@
         <a class="resource-card" href="atherosclerosis-patient-guide.html"><span class="rc-dot"></span><h3>טרשת עורקים</h3></a>
         <a class="resource-card" href="post-mi-patient-guide.html"><span class="rc-dot"></span><h3>היה לי התקף לב — מה עכשיו</h3></a>
         <a class="resource-card" href="afib-patient-guide.html"><span class="rc-dot"></span><h3>פרפור פרוזדורים</h3></a>
+        <a class="resource-card" href="syncope-patient-guide.html"><span class="rc-dot"></span><h3>עילפון (סינקופה)</h3></a>
         <a class="resource-card" href="heart-failure-patient-guide.html"><span class="rc-dot"></span><h3>אי ספיקת לב</h3></a>
         <a class="resource-card" href="aortic-stenosis-patient-guide.html"><span class="rc-dot"></span><h3>היצרות המסתם האאורטלי</h3></a>
         <a class="resource-card" href="mitral-regurgitation-patient-guide.html"><span class="rc-dot"></span><h3>דלף של המסתם המיטרלי</h3></a>
@@ -960,6 +985,7 @@
     <p class="category-intro">הבנת הסיכון האישי שלכם, כולל מחשבוני SCORE2 / SCORE2-OP / SCORE2-Diabetes, ואפשרויות הטיפול בכולסטרול ובלחץ הדם.</p>
     <div class="resource-grid">
       <a class="resource-card" href="primary-prevention-patient-guide.html"><span class="rc-dot"></span><h3>מניעה ראשונית + מחשבון סיכון</h3></a>
+      <a class="resource-card" href="heart-healthy-nutrition-patient-guide.html"><span class="rc-dot"></span><span class="rc-text"><h3>תזונה ללב בריא</h3><span class="rc-brands">לפי נייר העמדה של האיגוד הקרדיולוגי</span></span></a>
       <a class="resource-card" href="hypertension-patient-guide.html"><span class="rc-dot"></span><h3>יתר לחץ דם</h3></a>
       <a class="resource-card" href="ckm-patient-guide.html"><span class="rc-dot"></span><h3>התסמונת הקרדיו-כלייתית-מטבולית</h3></a>
       <a class="resource-card" href="fatty-liver-patient-guide.html"><span class="rc-dot"></span><h3>כבד שומני + מחשבון FIB-4</h3></a>
@@ -988,6 +1014,8 @@
         <a class="resource-card" href="tee-patient-guide.html"><span class="rc-dot"></span><h3>אקו דרך הוושט (TEE)</h3></a>
         <a class="resource-card" href="holter-ecg-patient-guide.html"><span class="rc-dot"></span><h3>הולטר אק"ג</h3></a>
         <a class="resource-card" href="holter-bp-patient-guide.html"><span class="rc-dot"></span><h3>הולטר לחצי דם</h3></a>
+        <a class="resource-card" href="loop-recorder-patient-guide.html"><span class="rc-dot"></span><h3>מקליט אירועים חיצוני (Loop recorder)</h3></a>
+        <a class="resource-card" href="eps-patient-guide.html"><span class="rc-dot"></span><h3>מחקר אלקטרופיזיולוגי (EPS)</h3></a>
         <a class="resource-card" href="strain-echo-patient-guide.html"><span class="rc-dot"></span><h3>Strain Echo</h3></a>
       </div>
     </div>
@@ -1002,9 +1030,10 @@
       <a class="resource-card" href="bypass-surgery-patient-guide.html"><span class="rc-dot"></span><h3>ניתוח מעקפים</h3></a>
       <a class="resource-card" href="tavi-patient-guide.html"><span class="rc-dot"></span><h3>TAVI — החלפת מסתם אאורטלי בצנתור</h3></a>
       <a class="resource-card" href="teer-patient-guide.html"><span class="rc-dot"></span><h3>TEER — תיקון מסתם מיטרלי בצנתור</h3></a>
-      <a class="resource-card" href="tricuspid-teer-patient-guide.html"><span class="rc-dot"></span><h3>Tricuspid TEER — מסתם תלת-צניפי</h3></a>
+      <a class="resource-card" href="tricuspid-teer-patient-guide.html"><span class="rc-dot"></span><h3>Tricuspid TEER — תיקון המסתם הטריקוספידלי בצנתור</h3></a>
       <a class="resource-card" href="avr-surgery-patient-guide.html"><span class="rc-dot"></span><h3>ניתוח החלפת מסתם אאורטלי (AVR)</h3></a>
-      <a class="resource-card" href="mvr-surgery-patient-guide.html"><span class="rc-dot"></span><h3>ניתוח מסתם מיטרלי (MVR)</h3></a>
+      <a class="resource-card" href="mvr-surgery-patient-guide.html"><span class="rc-dot"></span><h3>ניתוח לתיקון או החלפה של המסתם המיטרלי (MVR)</h3></a>
+      <a class="resource-card" href="ilr-implant-patient-guide.html"><span class="rc-dot"></span><h3>השתלת ILR — מקליט אירועים מושתל</h3></a>
     </div>
   </section>
 
@@ -1064,6 +1093,7 @@
     <p class="disclaimer">
       אין להעתיק, לשכפל, להפיץ או לפרסם תוכן זה, כולו או חלקו, בכל אמצעי שהוא, ללא קבלת רשות מראש ובכתב. כל הזכויות שמורות &copy; ד״ר עמנואל הררי.
     </p>
+    <p class="legal-links"><a href="accessibility-statement.html">הצהרת נגישות</a><span class="sep" aria-hidden="true">|</span><a href="privacy-policy.html">מדיניות פרטיות</a></p>
     <button type="button" class="print-btn" onclick="window.print()">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
       הדפסת העמוד
